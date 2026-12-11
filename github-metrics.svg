@@ -512,7 +512,7 @@
                                     </svg>
                                     <div class="name">
                                         <span>xXDavisitoXx/Zabbix8_on_Debian13</span>
-                                        <span>created 29 days ago</span>
+                                        <span>created Nov 11 2026</span>
                                     </div>
                                 </div>
                                 <div class="field description">
@@ -695,7 +695,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 10 Dec 2026, 12:55:03 (timezone Europe/Madrid) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 11 Dec 2026, 13:39:05 (timezone Europe/Madrid) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
